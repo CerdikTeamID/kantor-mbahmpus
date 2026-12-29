@@ -1,0 +1,38 @@
+{
+  "sari": {
+    "ringkasan": "Kantor baru dibuka. Belum ada laporan.",
+    "menunggu": [
+      "Setujui jadwal kerja karyawan"
+    ]
+  },
+  "wulan": {
+    "ringkasan": "Menunggu tema pertama.",
+    "menunggu": [
+      "Pilih tema konten minggu pertama"
+    ]
+  },
+  "bayu": {
+    "ringkasan": "Belum ada naskah.",
+    "menunggu": [
+      "Tentukan gaya bicara Mbah Mpus"
+    ]
+  },
+  "jati": {
+    "ringkasan": "Belum ada bahan untuk diedit.",
+    "menunggu": [
+      "Siapkan rekaman layar game"
+    ]
+  },
+  "ratna": {
+    "ringkasan": "Belum ada jadwal unggah."
+  },
+  "damar": {
+    "ringkasan": "Belum ada data views, likes, follower."
+  },
+  "tari": {
+    "ringkasan": "Belum ada ilustrasi."
+  },
+  "udin": {
+    "ringkasan": "Belum ada video."
+  }
+}
